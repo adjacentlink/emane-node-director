@@ -109,7 +109,7 @@ class EELParser:
             event_nodeid = int(moduleid.split(':')[1])
 
             if eventtype == 'location':
-                lat, lon, alt = list(map(float, eventargs[1:]))
+                lat, lon, alt = list(map(float, eventargs[1:4]))
                 row = rows[event_nodeid]
                 row[0] = event_nodeid
                 row[1] = lat
